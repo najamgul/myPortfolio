@@ -1,0 +1,28 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="120" x2="720" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6F78FF" stop-opacity="0.82" />
+      <stop offset="0.45" stop-color="#1A9FFF" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#08F7FE" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="160" y1="140" x2="640" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9CB7FF" stop-opacity="0.5" />
+      <stop offset="1" stop-color="#4EE6FF" stop-opacity="0.65" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="80" y="80" width="640" height="840" rx="120" />
+    </clipPath>
+  </defs>
+  <rect x="80" y="80" width="640" height="840" rx="120" fill="url(#bg)" opacity="0.65" />
+  <rect x="88" y="88" width="624" height="824" rx="112" stroke="url(#stroke)" stroke-opacity="0.75" stroke-width="4" />
+  <g clip-path="url(#clip)">
+    <ellipse cx="400" cy="372" rx="180" ry="180" fill="rgba(3,7,18,0.38)" />
+    <ellipse cx="400" cy="360" rx="168" ry="168" fill="rgba(12,18,38,0.72)" />
+    <ellipse cx="400" cy="340" rx="132" ry="132" fill="rgba(20,30,64,0.88)" />
+    <path d="M400 492c76 0 138-62 138-138s-62-138-138-138-138 62-138 138 62 138 138 138Z" fill="rgba(74,120,255,0.6)" opacity="0.25" />
+    <path d="M400 472c65.989 0 120-54.011 120-120S465.989 232 400 232 280 286.011 280 352s54.011 120 120 120Z" fill="rgba(8,247,254,0.22)" />
+    <path d="M400 540c-134.182 0-242.943 98.272-242.943 219.5V920h485.886v-160.5C642.943 638.272 534.182 540 400 540Z" fill="rgba(6,10,20,0.82)" />
+    <path d="M400 580c-108.285 0-196 79.962-196 178.667V920h392V758.667C596 659.962 508.285 580 400 580Z" fill="rgba(16,26,56,0.78)" />
+    <path d="M400 600c-89.02 0-161 65.355-161 146v174h322V746c0-80.645-71.98-146-161-146Z" fill="rgba(24,38,84,0.75)" />
+  </g>
+</svg>
