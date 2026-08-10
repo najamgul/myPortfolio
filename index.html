@@ -3,272 +3,501 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Najam Gul - Cyber Security focused computer engineer portfolio with projects, experience, and certifications." />
-    <title>Najam Gul | Cyber Security Portfolio</title>
+
+    <title>Najam Gul — Full-Stack Developer</title>
+    <meta name="description" content="Full-stack developer specializing in React, TypeScript, Python and security engineering. I build production web platforms, AI-integrated workflows and threat-intelligence tooling." />
+    <meta name="author" content="Najam Gul" />
+    <meta name="theme-color" content="#0a0e14" />
+    <link rel="canonical" href="https://najamgul.github.io/myPortfolio/" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Najam Gul — Full-Stack Developer" />
+    <meta property="og:description" content="I build production web platforms end-to-end — React/TypeScript frontends, Python & Node backends, AI-integrated workflows — with a security engineer's mindset." />
+    <meta property="og:url" content="https://najamgul.github.io/myPortfolio/" />
+    <meta property="og:image" content="https://najamgul.github.io/myPortfolio/assets/img/najam.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Najam Gul — Full-Stack Developer" />
+    <meta name="twitter:description" content="Production web platforms, AI-integrated workflows and security tooling. React · TypeScript · Python · Flask." />
+
+    <!-- Favicon: inline SVG, no extra request -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e14'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='28' font-weight='700' fill='%234ee1a0' text-anchor='middle'%3E%26gt;_%3C/text%3E%3C/svg%3E" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Najam Gul",
+        "jobTitle": "Full-Stack Developer",
+        "email": "mailto:najamgul02@gmail.com",
+        "telephone": "+91-7006694099",
+        "url": "https://najamgul.github.io/myPortfolio/",
+        "image": "https://najamgul.github.io/myPortfolio/assets/img/najam.jpg",
+        "sameAs": [
+            "https://github.com/najamgul",
+            "https://www.linkedin.com/in/najam-gul-"
+        ],
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Pillai College of Engineering, Navi Mumbai" },
+            { "@type": "CollegeOrUniversity", "name": "Kashmir Government Polytechnic College, Srinagar" }
+        ],
+        "worksFor": { "@type": "Organization", "name": "Tohund Guide Business Consultants Pvt. Ltd." },
+        "knowsAbout": [
+            "Full-Stack Development", "React", "TypeScript", "Python", "Flask",
+            "Node.js", "REST APIs", "Cybersecurity", "Threat Intelligence", "Machine Learning"
+        ]
+    }
+    </script>
 </head>
 <body>
+    <script>document.documentElement.classList.add("js");</script>
+
+    <a class="skip-link" href="#main">Skip to content</a>
     <canvas id="bg-canvas" aria-hidden="true"></canvas>
-    <div class="page-wrapper">
-        <header class="top-nav" id="top">
-            <a class="brand" href="#hero">Najam Gul</a>
-            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- ============================== Header ============================== -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="Najam Gul — home">
+                <span class="brand-prompt">~/</span>najam-gul<span class="brand-cursor" aria-hidden="true"></span>
+            </a>
+
+            <nav class="site-nav" id="siteNav" aria-label="Primary">
+                <a href="#about" data-spy>About</a>
+                <a href="#experience" data-spy>Experience</a>
+                <a href="#projects" data-spy>Projects</a>
+                <a href="#skills" data-spy>Skills</a>
+                <a href="#education" data-spy>Education</a>
+                <a href="#contact" data-spy>Contact</a>
+                <a class="nav-github" href="https://github.com/najamgul" target="_blank" rel="noopener" aria-label="GitHub profile">
+                    <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                </a>
+                <button class="palette-btn" id="paletteBtn" type="button" aria-label="Open command palette">
+                    <span class="palette-btn-icon" aria-hidden="true">⌘</span>K
+                </button>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
                 <span class="sr-only">Toggle navigation</span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
             </button>
-            <nav class="nav-links" id="siteNav">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#education">Education</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
+        </div>
+    </header>
 
-        <main>
-            <section class="hero" id="hero">
-                <div class="hero-main">
-                    <div class="hero-content">
-                        <p class="eyebrow">Cyber Security • Design • Innovation</p>
-                        <h1>Hi, I'm <span>Najam Gul</span></h1>
-                        <p class="lead">Versatile computer engineering student specializing in cyber security, blending defensive engineering, thoughtful UI/UX, and rapid prototyping to ship resilient digital experiences.</p>
-                        <div class="hero-actions">
-                            <a class="btn primary" href="mailto:najamgul02@gmail.com">Let's Collaborate</a>
-                            <a class="btn ghost" href="https://www.linkedin.com/in/najam-gul-" target="_blank" rel="noopener">LinkedIn</a>
-                        </div>
-                    </div>
-                    <figure class="hero-media">
-                        <span class="hero-media-glow" aria-hidden="true"></span>
-                        <img src="assets/img/najam.jpg" alt="Portrait of Najam Gul" loading="lazy" />
-                    </figure>
-                </div>
-                <div class="hero-badges">
-                    <div>
-                        <span class="badge-title">Focus</span>
-                        <p>Cyber Security &amp; UI/UX</p>
-                    </div>
-                    <div>
-                        <span class="badge-title">Toolset</span>
-                        <p>Java • Python • AWS • Figma</p>
-                    </div>
-                    <div>
-                        <span class="badge-title">Mindset</span>
-                        <p>Adaptive, analytical, collaborative</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="panel" id="about">
-                <header>
-                    <h2>About</h2>
-                    <p>Cyber security specialist in the making with a passion for human-centric interfaces.</p>
-                </header>
-                <div class="panel-content">
-                    <p>I'm a motivated Computer Engineering student at Pillai College of Engineering, specializing in Cyber Security. I thrive in fast-paced environments where design meets defensive engineering—crafting intuitive experiences while keeping them resilient. From prototyping in Figma to hardening cloud-native systems, I leverage a versatile toolkit and an adaptive mindset to deliver impact.</p>
-                    <p>Beyond code, I enjoy decoding complex problems into clear visuals, mentoring peers, and exploring the latest in threat intelligence. I'm actively looking for opportunities to apply my interdisciplinary skillset on real-world challenges.</p>
-                </div>
-            </section>
-
-            <section class="panel" id="skills">
-                <header>
-                    <h2>Skills Matrix</h2>
-                    <p>A blend of engineering depth, security awareness, and design fluency.</p>
-                </header>
-                <div class="skills-grid">
-                    <article>
-                        <h3>Programming</h3>
-                        <ul>
-                            <li>Java</li>
-                            <li>Python</li>
-                            <li>C / C++</li>
-                            <li>SQL</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Web Stack</h3>
-                        <ul>
-                            <li>HTML &amp; CSS</li>
-                            <li>JavaScript</li>
-                            <li>MySQL</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Cloud &amp; Platforms</h3>
-                        <ul>
-                            <li>AWS</li>
-                            <li>Google Cloud</li>
-                            <li>Git</li>
-                            <li>Linux</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Testing &amp; QA</h3>
-                        <ul>
-                            <li>JMeter</li>
-                            <li>Burp Suite</li>
-                            <li>Cypress</li>
-                            <li>Bugzilla</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Design Toolkit</h3>
-                        <ul>
-                            <li>Figma</li>
-                            <li>Canva</li>
-                            <li>Adobe Illustrator</li>
-                            <li>Photoshop</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Core Concepts</h3>
-                        <ul>
-                            <li>Cyber Security</li>
-                            <li>OOP &amp; SDLC</li>
-                            <li>UI/UX Principles</li>
-                            <li>Database Systems</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Soft Skills</h3>
-                        <ul>
-                            <li>Problem Solving</li>
-                            <li>Team Collaboration</li>
-                            <li>Communication</li>
-                            <li>Creative Thinking</li>
-                        </ul>
-                    </article>
-                </div>
-            </section>
-
-            <section class="panel" id="experience">
-                <header>
-                    <h2>Experience</h2>
-                    <p>Stories of growth, leadership, and visual communication.</p>
-                </header>
-                <div class="timeline">
-                    <article>
-                        <div class="timeline-header">
-                            <h3>Senior Graphic Designer</h3>
-                            <span class="meta">CSI, Pillai College of Engineering · Aug 2024 – Aug 2025</span>
-                        </div>
-                        <p>Led the visual identity of 20+ technical events, elevating experiences for over 500 attendees. Built design systems that balanced clarity, accessibility, and brand consistency while collaborating with cross-functional student teams.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="panel" id="projects">
-                <header>
-                    <h2>Highlighted Projects</h2>
-                    <p>Connecting threat intelligence, automation, and UX.</p>
-                </header>
-                <div class="cards-grid">
-                    <a class="project-card" href="https://github.com/najamgul/Web-Scraper" target="_blank" rel="noopener">
-                        <article>
-                            <h3>Web Scraper for Threat Intelligence</h3>
-                            <p>Aggregates signals from Google, VirusTotal, and Shodan APIs to predict emerging cyber threats with machine learning. Built pipelines for data enrichment and proactive alerting.</p>
-                            <p class="tech">APIs · Python · ML</p>
-                        </article>
-                    </a>
-                    <a class="project-card" href="https://github.com/najamgul/MERIT_LIST_GENERATION_SYSTEM" target="_blank" rel="noopener">
-                        <article>
-                            <h3>Merit List Generation System</h3>
-                            <p>Replaced a manual, error-prone workflow with a PHP + MySQL application that automates merit list creation, improving accuracy and turnaround time.</p>
-                            <p class="tech">PHP · MySQL · Automation</p>
-                        </article>
-                    </a>
-                    <a class="project-card" href="https://github.com/najamgul" target="_blank" rel="noopener">
-                        <article>
-                            <h3>E-commerce Website Testing</h3>
-                            <p>Crafted detailed functional and performance test plans to uncover critical issues in a commerce platform using JMeter and Burp Suite.</p>
-                            <p class="tech">QA · JMeter · Burp Suite</p>
-                        </article>
-                    </a>
-                </div>
-            </section>
-
-            <section class="panel" id="certifications">
-                <header>
-                    <h2>Certifications</h2>
-                    <p>Continuous learning across cloud, security, and development.</p>
-                </header>
-                <ul class="cert-list">
-                    <li>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</li>
-                    <li>Google Cloud Cybersecurity Certificate · Google Cloud · 2025</li>
-                    <li>Java Course - Mastering the Fundamentals · Scaler · 2025</li>
-                    <li>Critical Infrastructure Protection · OPSWAT · 2024</li>
-                    <li>Responsive Web Design · freeCodeCamp · 2021</li>
-                </ul>
-            </section>
-
-            <section class="panel" id="education">
-                <header>
-                    <h2>Education</h2>
-                    <p>Engineering foundation with cyber security specialization.</p>
-                </header>
-                <div class="timeline">
-                    <article>
-                        <div class="timeline-header">
-                            <h3>B.Tech Computer Engineering · Cyber Security</h3>
-                            <span class="meta">Pillai College of Engineering, Navi Mumbai · 2023 – Present</span>
-                        </div>
-                        <p>CGPA: 7.5 (Till Semester VI). Building expertise in security, systems, and UI/UX underpinned by real-world projects.</p>
-                    </article>
-                    <article>
-                        <div class="timeline-header">
-                            <h3>Diploma in Computer Engineering</h3>
-                            <span class="meta">Kashmir Govt. Polytechnic College, Srinagar · 2020 – 2023</span>
-                        </div>
-                        <p>Graduated with 80.91%. Focused on core computing foundations, database systems, and collaborative project work.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="panel" id="contact">
-                <header>
-                    <h2>Contact</h2>
-                    <p>Let's collaborate on resilient digital products.</p>
-                </header>
-                <div class="contact-grid">
-                    <div>
-                        <h3>Reach Out</h3>
-                        <ul>
-                            <li><a href="tel:+917006694099">+91 7006694099</a></li>
-                            <li><a href="mailto:najamgul02@gmail.com">najamgul02@gmail.com</a></li>
-                            <li><a href="https://www.linkedin.com/in/najam-gul-" target="_blank" rel="noopener">linkedin.com/in/najam-gul-</a></li>
-                        </ul>
-                    </div>
-                    <form class="contact-form" action="https://formsubmit.co/najamgul02@gmail.com" method="POST">
-                        <input type="hidden" name="_captcha" value="false" />
-                        <label for="name">Name</label>
-                        <input id="name" name="name" type="text" required />
-
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" required />
-
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="4" required></textarea>
-
-                        <button class="btn primary" type="submit">Send Message</button>
-                    </form>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer">
-            <p>&copy; <span id="year"></span> Najam Gul. Built with curiosity and a security-first mindset.</p>
-            <a class="back-to-top" href="#top">Back to top</a>
-        </footer>
+    <!-- Social rails (desktop) -->
+    <div class="side-rail rail-left" aria-hidden="false">
+        <a href="https://github.com/najamgul" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/najam-gul-" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="mailto:najamgul02@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg>
+        </a>
+    </div>
+    <div class="side-rail rail-right">
+        <a class="rail-email" href="mailto:najamgul02@gmail.com">najamgul02@gmail.com</a>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js" integrity="sha512-J5ZmC6jq6oWvBGcb/AWeYmja+1kSMTBIoTTJJ0wIWO/OgS6QZJG1wsTP0dOh2ATY5WmOx5qI+7gxE9k1I+Iz+A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <main id="main">
+        <!-- ============================== Hero ============================== -->
+        <section class="hero" id="top">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-eyebrow mono"><span class="prompt-char">$</span> whoami</p>
+                    <h1 class="hero-name">Najam Gul<span class="accent">.</span></h1>
+                    <p class="hero-role mono">
+                        <span class="sr-only">Role: Full-Stack Developer</span>
+                        <span aria-hidden="true"><span class="tok-kw">const</span> <span class="tok-var">role</span> = <span class="tok-str">"<span id="typedRole">Full-Stack Developer</span>"</span>;<span class="type-cursor"></span></span>
+                    </p>
+                    <p class="hero-lead">
+                        I build production web platforms end-to-end — React &amp; TypeScript on the front,
+                        Python &amp; Node behind the API, AI woven into the workflow — with a security
+                        engineer's paranoia baked in from the first commit.
+                    </p>
+                    <p class="hero-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Open to software engineering opportunities
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#projects">View my work</a>
+                        <a class="btn ghost" href="https://github.com/najamgul" target="_blank" rel="noopener">
+                            GitHub
+                            <svg class="ext" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive terminal — click it and type `help` -->
+                <div class="terminal reveal" id="terminal">
+                    <div class="term-chrome">
+                        <span class="term-dot red" aria-hidden="true"></span>
+                        <span class="term-dot yellow" aria-hidden="true"></span>
+                        <span class="term-dot green" aria-hidden="true"></span>
+                        <span class="term-title mono">najam@portfolio: ~</span>
+                        <span class="term-hint mono">try “help”</span>
+                    </div>
+                    <div class="term-body mono" id="termBody" role="log" aria-label="Interactive terminal — type help for commands" tabindex="0"></div>
+                    <label class="sr-only" for="termInput">Terminal input</label>
+                    <input id="termInput" class="term-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+                </div>
+            </div>
+            <a class="scroll-cue mono" href="#about" aria-label="Scroll to About">
+                <span>scroll</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14m0 0 6-6m-6 6-6-6"/></svg>
+            </a>
+        </section>
+
+        <!-- ============================== About ============================== -->
+        <section class="section" id="about">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 01 — about</p>
+                <h2>Builder by trade, breaker by training</h2>
+            </header>
+            <div class="about-grid">
+                <div class="about-copy reveal">
+                    <p>
+                        I'm a full-stack developer who owns software end-to-end: requirements, architecture,
+                        UI, APIs, database, deployment — and the debugging session at 2 a.m. when production
+                        disagrees with the plan. Over an 8-month tenure at
+                        <strong>Tohund Guide Business Consultants</strong> I shipped and maintained business
+                        platforms serving Indian and UAE/Gulf markets: React + TypeScript frontends,
+                        Firebase/Supabase backends, REST integrations, cost calculators, dashboards and
+                        AI-assisted consultation flows built on Google GenAI.
+                    </p>
+                    <p>
+                        My degree is Computer Engineering with a <strong>cybersecurity specialization</strong>,
+                        and it shows in how I build. I've written a threat-intelligence platform that fuses
+                        five OSINT APIs and scores indicators with machine learning, tested apps with Burp
+                        Suite and JMeter, and learned to treat every input as hostile until proven otherwise.
+                        Thinking like an attacker makes me a more careful engineer.
+                    </p>
+                    <p>
+                        What I care about: clean component architecture, APIs that are boring in the best way,
+                        measurable impact over motion, and code the next developer can read without archaeology.
+                    </p>
+                    <ul class="about-stats mono" aria-label="Quick stats">
+                        <li><span class="stat-num">8<span class="accent">+</span></span><span class="stat-label">months in production</span></li>
+                        <li><span class="stat-num">5</span><span class="stat-label">OSINT APIs fused into one platform</span></li>
+                        <li><span class="stat-num">80<span class="accent">%</span></span><span class="stat-label">manual processing automated</span></li>
+                        <li><span class="stat-num">2</span><span class="stat-label">markets shipped for — India &amp; Gulf</span></li>
+                    </ul>
+                </div>
+                <figure class="about-photo reveal">
+                    <div class="photo-frame">
+                        <img src="assets/img/najam.jpg" alt="Portrait of Najam Gul" width="320" height="400" loading="lazy" />
+                    </div>
+                    <figcaption class="mono">najam.jpg — human behind the commits</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ============================== Experience ============================== -->
+        <section class="section" id="experience">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 02 — experience</p>
+                <h2>Where I've shipped</h2>
+            </header>
+            <div class="xp-list">
+                <article class="xp-card reveal">
+                    <div class="xp-meta mono">
+                        <span class="xp-period">8-month tenure</span>
+                        <span class="xp-type">Full-time</span>
+                    </div>
+                    <div class="xp-body">
+                        <h3>Full-Stack Developer <span class="xp-at">@ Tohund Guide Business Consultants Pvt.&nbsp;Ltd.</span></h3>
+                        <ul class="xp-points">
+                            <li>Shipped and maintained production web platforms for consulting, compliance and professional-service operations across <strong>Indian and UAE/Gulf markets</strong> — owning features from requirement to deployment.</li>
+                            <li>Built responsive, component-driven frontends with <strong>React, TypeScript and Vite</strong>; structured service pages, dashboards, enquiry workflows and interactive cost calculators.</li>
+                            <li>Integrated <strong>AI-assisted consultation and information-retrieval workflows</strong> into client-facing products using Google GenAI.</li>
+                            <li>Designed and consumed <strong>REST APIs</strong>; wired authentication, database operations and infrastructure on <strong>Firebase and Supabase</strong>.</li>
+                            <li>Worked directly with business stakeholders to turn ambiguous requirements into working software — then handled the production issues, debugging and post-release fixes myself.</li>
+                        </ul>
+                        <p class="xp-stack mono">React · TypeScript · Vite · Node.js · Firebase · Supabase · Google GenAI · REST</p>
+                    </div>
+                </article>
+
+                <article class="xp-card reveal">
+                    <div class="xp-meta mono">
+                        <span class="xp-period">Aug 2024 — Aug 2025</span>
+                        <span class="xp-type">Part-time</span>
+                    </div>
+                    <div class="xp-body">
+                        <h3>Graphic Designer <span class="xp-at">@ CSI, Pillai College of Engineering</span></h3>
+                        <ul class="xp-points">
+                            <li>Owned visual identity for <strong>20+ technical events</strong> reaching 500+ participants — posters, social creatives and event branding.</li>
+                            <li>Translated rough requirements from student teams into consistent, professional visual systems under recurring deadlines.</li>
+                        </ul>
+                        <p class="xp-stack mono">Photoshop · Illustrator · Canva</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============================== Projects ============================== -->
+        <section class="section" id="projects">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 03 — projects</p>
+                <h2>Things I've built</h2>
+            </header>
+
+            <!-- Featured -->
+            <article class="feature-card reveal">
+                <div class="feature-info">
+                    <p class="feature-tag mono">★ featured project</p>
+                    <h3>Threat Intelligence Platform</h3>
+                    <div class="feature-desc">
+                        <p>
+                            A full-stack OSINT platform that ingests URLs, IPs and other indicators of
+                            compromise, enriches them across <strong>Shodan, VirusTotal, AbuseIPDB,
+                            AlienVault OTX and Google Custom Search</strong>, then scores the threat with a
+                            <strong>Random Forest classifier</strong> — turning raw scraping into an
+                            automated verdict a human can act on.
+                        </p>
+                        <p class="feature-flow mono">
+                            indicator → scrape + enrich (5 APIs) → ML scoring → MongoDB → Flask API → dashboard
+                        </p>
+                    </div>
+                    <p class="feature-stack mono">Python · Flask · React · MongoDB · Random Forest · Render</p>
+                    <div class="feature-links">
+                        <a class="btn primary sm" href="https://web-scraper-wimh.onrender.com/" target="_blank" rel="noopener">Live demo
+                            <svg class="ext" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        </a>
+                        <a class="btn ghost sm" href="https://github.com/najamgul/Web-Scraper" target="_blank" rel="noopener">Source
+                            <svg class="ext" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="feature-visual mono" aria-hidden="true">
+                    <div class="fv-window">
+                        <div class="fv-bar"><span></span><span></span><span></span></div>
+                        <pre class="fv-code"><code><span class="tok-kw">POST</span> /api/scan
+<span class="tok-cm">{ "indicator": "185.220.101.34" }</span>
+
+<span class="tok-fn">enrich</span>(shodan, virustotal, abuseipdb, otx)
+<span class="tok-fn">classify</span>(features) <span class="tok-cm"># RandomForest</span>
+
+<span class="tok-var">verdict</span>: <span class="tok-str">"malicious"</span>
+<span class="tok-var">confidence</span>: <span class="tok-num">0.94</span>
+<span class="tok-var">stored</span>: mongodb ✓</code></pre>
+                    </div>
+                </div>
+            </article>
+
+            <div class="cards-grid">
+                <article class="project-card reveal">
+                    <div class="pc-top">
+                        <svg class="pc-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" opacity=".0"/><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg>
+                        <span class="pc-badge mono">client work · in production</span>
+                    </div>
+                    <h3>Tohund Guide — Gulf Business Platforms</h3>
+                    <p>
+                        Consultancy platforms for UAE/Gulf company-formation services: structured service
+                        catalogs, interactive cost calculators, consultation workflows and Google GenAI-powered
+                        assistance — built as reusable, typed component systems.
+                    </p>
+                    <p class="pc-stack mono">React · TypeScript · Vite · React Router · Google GenAI</p>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="pc-top">
+                        <svg class="pc-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 4h16v4H4zM4 12h10v8H4zM18 12h2v8h-2z"/></svg>
+                        <a class="pc-link" href="https://github.com/najamgul/MERIT_LIST_GENERATION_SYSTEM" target="_blank" rel="noopener" aria-label="Merit List Generation System on GitHub">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        </a>
+                    </div>
+                    <h3>Merit List Generation System</h3>
+                    <p>
+                        Replaced a manual, error-prone admissions workflow with a database-driven ranking and
+                        merit-generation system — cutting processing time by <strong>~80%</strong> for
+                        administrative staff.
+                    </p>
+                    <p class="pc-stack mono">PHP · MySQL · JavaScript</p>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="pc-top">
+                        <svg class="pc-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.2 7.9-8 9-4.8-1.1-8-4.5-8-9V7l8-4z"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span class="pc-badge mono">case study</span>
+                    </div>
+                    <h3>E-Commerce Security &amp; QA Analysis</h3>
+                    <p>
+                        Designed and executed test plans across core commerce flows: functional and edge-case
+                        suites, load testing with JMeter, and security analysis of HTTP request/response
+                        behavior with Burp Suite.
+                    </p>
+                    <p class="pc-stack mono">JMeter · Burp Suite · Test Design</p>
+                </article>
+            </div>
+
+            <p class="more-link reveal">
+                <a class="mono" href="https://github.com/najamgul?tab=repositories" target="_blank" rel="noopener">ls --all ~/github → see everything on GitHub ↗</a>
+            </p>
+        </section>
+
+        <!-- ============================== Skills ============================== -->
+        <section class="section" id="skills">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 04 — skills</p>
+                <h2>Tools I think in</h2>
+            </header>
+            <div class="skills-grid">
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">01.</span> languages</h3>
+                    <ul class="chip-list">
+                        <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>C / C++</li><li>PHP</li><li>SQL</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">02.</span> frontend</h3>
+                    <ul class="chip-list">
+                        <li>React</li><li>React Router</li><li>Vite</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Responsive Design</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">03.</span> backend &amp; apis</h3>
+                    <ul class="chip-list">
+                        <li>Node.js</li><li>Flask</li><li>REST APIs</li><li>API Integration</li><li>Auth Workflows</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">04.</span> data, ai &amp; ml</h3>
+                    <ul class="chip-list">
+                        <li>MongoDB</li><li>MySQL</li><li>SQLite</li><li>Firebase</li><li>Supabase</li><li>Google GenAI</li><li>Random Forest</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">05.</span> security</h3>
+                    <ul class="chip-list">
+                        <li>Threat Intelligence</li><li>IOC Analysis</li><li>Burp Suite</li><li>Web Security Testing</li><li>Vulnerability Assessment</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3 class="mono"><span class="accent">06.</span> cloud, devops &amp; qa</h3>
+                    <ul class="chip-list">
+                        <li>AWS EC2</li><li>Google Cloud</li><li>OCI</li><li>Vercel</li><li>Render</li><li>Linux</li><li>Git / GitHub</li><li>JMeter</li><li>Selenium</li><li>JUnit</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============================== Education & Certs ============================== -->
+        <section class="section" id="education">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 05 — education &amp; certifications</p>
+                <h2>Credentials</h2>
+            </header>
+            <div class="edu-grid">
+                <div class="edu-col reveal">
+                    <h3 class="col-title mono">education</h3>
+                    <article class="edu-card">
+                        <h4>B.Tech, Computer Engineering — Cybersecurity</h4>
+                        <p class="edu-meta mono">Pillai College of Engineering, Navi Mumbai · 2023 — 2026</p>
+                        <p class="edu-note">CGPA 7.77 / 10 · security-specialized curriculum: networks, systems, DBMS, threat analysis</p>
+                    </article>
+                    <article class="edu-card">
+                        <h4>Diploma, Computer Engineering</h4>
+                        <p class="edu-meta mono">Kashmir Govt. Polytechnic College, Srinagar · 2020 — 2023</p>
+                        <p class="edu-note">80.91% · computing foundations, databases, collaborative projects</p>
+                    </article>
+                </div>
+                <div class="edu-col reveal">
+                    <h3 class="col-title mono">certifications</h3>
+                    <ul class="cert-list">
+                        <li><span class="cert-name">Oracle Cloud Infrastructure Foundations Associate</span><span class="cert-meta mono">Oracle · 2025</span></li>
+                        <li><span class="cert-name">Google Cloud Cybersecurity Certificate</span><span class="cert-meta mono">Google Cloud · 2025</span></li>
+                        <li><span class="cert-name">Java: Mastering the Fundamentals</span><span class="cert-meta mono">Scaler · 2025</span></li>
+                        <li><span class="cert-name">Basics of Java — 90%</span><span class="cert-meta mono">Udemy · 2023</span></li>
+                        <li><span class="cert-name">Responsive Web Design — 90%</span><span class="cert-meta mono">freeCodeCamp · 2021</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================== Contact ============================== -->
+        <section class="section contact" id="contact">
+            <header class="section-head reveal">
+                <p class="section-label mono">// 06 — contact</p>
+                <h2>Let's build something</h2>
+                <p class="contact-lead">
+                    I'm currently open to software engineering roles and interesting projects.
+                    Whether it's a role, a collaboration, or a question about something I've built —
+                    my inbox is open and I actually reply.
+                </p>
+            </header>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <a class="btn primary" href="mailto:najamgul02@gmail.com">najamgul02@gmail.com</a>
+                    <ul class="contact-rows mono">
+                        <li><span class="c-key">phone</span><a href="tel:+917006694099">+91 70066 94099</a></li>
+                        <li><span class="c-key">github</span><a href="https://github.com/najamgul" target="_blank" rel="noopener">github.com/najamgul</a></li>
+                        <li><span class="c-key">linkedin</span><a href="https://www.linkedin.com/in/najam-gul-" target="_blank" rel="noopener">in/najam-gul-</a></li>
+                        <li><span class="c-key">based in</span><span>India · open to remote &amp; relocation</span></li>
+                    </ul>
+                </div>
+                <form class="contact-form reveal" action="https://formsubmit.co/najamgul02@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Portfolio contact — najamgul.github.io" />
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_next" value="https://najamgul.github.io/myPortfolio/?sent=1#contact" />
+                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true" />
+
+                    <div class="field">
+                        <label class="mono" for="name">name</label>
+                        <input id="name" name="name" type="text" placeholder="Ada Lovelace" required />
+                    </div>
+                    <div class="field">
+                        <label class="mono" for="email">email</label>
+                        <input id="email" name="email" type="email" placeholder="ada@example.com" required />
+                    </div>
+                    <div class="field">
+                        <label class="mono" for="message">message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Let's talk about…" required></textarea>
+                    </div>
+                    <button class="btn primary" type="submit">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="mono">
+            designed &amp; hand-built by <strong>Najam Gul</strong> — vanilla HTML/CSS/JS, zero frameworks, zero trackers
+            · <a href="https://github.com/najamgul/myPortfolio" target="_blank" rel="noopener">view source ↗</a>
+        </p>
+        <p class="mono footer-hint">press <kbd>Ctrl</kbd><kbd>K</kbd> to navigate like a dev · © <span id="year">2026</span></p>
+    </footer>
+
+    <!-- ============================== Command palette ============================== -->
+    <div class="cmdk" id="cmdk" hidden>
+        <div class="cmdk-backdrop" data-cmdk-close></div>
+        <div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+            <div class="cmdk-input-row">
+                <span class="cmdk-prompt mono" aria-hidden="true">&gt;</span>
+                <input id="cmdkInput" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Search commands" />
+                <kbd class="mono">esc</kbd>
+            </div>
+            <ul class="cmdk-list" id="cmdkList" role="listbox" aria-label="Commands"></ul>
+            <div class="cmdk-foot mono">
+                <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+                <span><kbd>↵</kbd> select</span>
+                <span><kbd>esc</kbd> close</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
     <script src="assets/js/background.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/terminal.js"></script>
+    <script src="assets/js/palette.js"></script>
 </body>
 </html>
